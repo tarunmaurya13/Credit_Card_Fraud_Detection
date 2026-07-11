@@ -10,11 +10,7 @@
 
 <br/>
 
-<!-- Badges Row 1 - Status (replace yourusername/credit-card-fraud-detection with your actual repo path) -->
-![GitHub last commit](https://img.shields.io/github/last-commit/yourusername/credit-card-fraud-detection?style=for-the-badge&color=00d9ff&labelColor=0d1117)
-![GitHub repo size](https://img.shields.io/github/repo-size/yourusername/credit-card-fraud-detection?style=for-the-badge&color=7c3aed&labelColor=0d1117)
-![GitHub stars](https://img.shields.io/github/stars/yourusername/credit-card-fraud-detection?style=for-the-badge&color=fbbf24&labelColor=0d1117)
-![GitHub forks](https://img.shields.io/github/forks/yourusername/credit-card-fraud-detection?style=for-the-badge&color=34d399&labelColor=0d1117)
+
 
 <br/>
 
